@@ -8,7 +8,7 @@
 # List of participating banks and other organisations
 
 Source: https://www.berlin-group.org/psd2-access-to-bank-accounts  
-Updated: 2019-04-01
+Updated: 2019-04-15
 
 | Organisation name | Country |
 | --- | --- |
@@ -35,6 +35,7 @@ Updated: 2019-04-01
 | equensWorldline SE | The Netherlands |
 | Erste Group Bank AG | Austria |
 | EURO Kartensysteme GmbH | Germany |
+| Eurobank Ergasias SA | Greece |
 | Finance Latvia Association | Latvia |
 | First Data Europe Limited | United Kingdom |
 | Holvi Payment Services Ltd | Finland |
