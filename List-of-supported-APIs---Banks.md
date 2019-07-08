@@ -1,17 +1,23 @@
 # API Standards
 
-* [Berlin Group](https://www.berlin-group.org/psd2-access-to-bank-accounts)
-* [STET](https://www.stet.eu/en/psd2/)
+The following list gives an overview of some common open APIs for PSD2:
+
+* [Berlin Group NextGenPSD2](https://www.berlin-group.org/psd2-access-to-bank-accounts)
+* [STET PSD2](https://www.stet.eu/en/psd2/)
 * [PolishAPI](https://polishapi.org/en/)
 * [Open Bank Project](https://psd2-api.openbankproject.com/)
 
-# List of participating banks and other organisations
+# List of participating banks and other organisations in the Berlin Group
 
 Source: https://www.berlin-group.org/psd2-access-to-bank-accounts  
-Updated: 2019-04-15
+Updated: 2019-05-24
+
+As Styx focuses on implementing a client for the Berlin Group NextGenPSD2 you can find a list of organisations that joined the Berlin Group below:
 
 | Organisation name | Country |
 | --- | --- |
+| Aegean Baltic Bank S.A. | Greece |
+| Attica Bank Banking Company S.A. | Greece |
 | Bancontact Company nv/sa | Belgium |
 | Bank of Israel | Israel |
 | Bankart d.o.o. | Slovenia |
@@ -32,6 +38,7 @@ Updated: 2019-04-15
 | DSGV (Deutscher Sparkassen- und Giroverband - German Savings Banks Association) | Germany |
 | Dutch Payments Association | The Netherlands |
 | DZ Bank AG | Germany |
+| EFG Bank SA | Luxembourg |
 | equensWorldline SE | The Netherlands |
 | Erste Group Bank AG | Austria |
 | EURO Kartensysteme GmbH | Germany |
