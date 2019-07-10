@@ -1,5 +1,3 @@
-# List of abbreviations
-
 Here you can find abbreviations that are commonly used in Styx.
 
 | Abbreviation | Description |
