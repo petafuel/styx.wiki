@@ -1,0 +1,17 @@
+The following directory is 'work-in-progress'. No liability assumed.
+
+Updated: 2019-08-21
+
+The table below lists SCA methods supported by each ASPSP, the implemented specification version and a ressource for further information.
+
+| ASPSP | Country | Spec Version | SCA (redirect) | SCA (OAuth2) | SCA (decoupled) | SCA (embedded) | URL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Deutsche Bank PFB AG + Norisbank GmbH | DE | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
+| Deutsche Bank AG (Corporate) | EU | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
+| Deutsche Bank AG | BE | 1.3 | NO | NO | YES | NO | https://developer.db.com/products/psd2 |
+| Deutsche Bank Sociedad Anónima Española | ES | 1.3 | NO | NO | YES | NO | https://developer.db.com/products/psd2 |
+| Deutsche Bank Società per azioni | IT | 1.3 | YES | NO | NO/YES | NO | https://developer.db.com/products/psd2 |
+| FIDUCIA & GAD IT AG (Volksbanken und Raiffeisenbanken, GLS Bank, EthikBank, etc.) | DE | 1.2 | NO | NO | NO | YES | https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html |
+| Postbank eine Niederlassung der DB PFB AG | DE | 1.3 | NO | NO | NO | YES | https://developer.db.com/products/psd2 |
+| Sparkassen, Landeskassen, Weberbank | DE | 1.3 | YES | YES | NO | YES | https://xs2a.sparkassen-hub.com/home |
+| Targobank | DE | 1.3 | NO | NO | YES | YES | https://www.bank-verlag.de/psd2-targobank |
