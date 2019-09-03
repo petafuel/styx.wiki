@@ -1,12 +1,13 @@
 The following directory is 'work-in-progress'. No liability assumed.
 
-Updated: 2019-08-22
+Updated: 2019-09-03
 
 The table below lists SCA methods supported by each ASPSP, the implemented specification version and a ressource for further information.
 
 | ASPSP | Country | Spec Version | SCA (redirect) | SCA (OAuth2) | SCA (decoupled) | SCA (embedded) | URL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Commerzbank AG | DE | 1.3 | NO | YES | NO | NO | https://psd2.developer.commerzbank.com |
+| Consorsbank (BNP Paribas S.A.) | DE | 1.3 |  YES | NO | NO | NO | https://www.consorsbank.de/ev/Service-Beratung/xs2a |
 | Deutsche Bank PFB AG + Norisbank GmbH | DE | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
 | Deutsche Bank AG (Corporate) | EU | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
 | Deutsche Bank AG | BE | 1.3 | NO | NO | YES | NO | https://developer.db.com/products/psd2 |
