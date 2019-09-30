@@ -1,6 +1,6 @@
 The following directory is 'work-in-progress'. No liability assumed.
 
-Updated: 2019-09-10
+Updated: 2019-09-30
 
 The table below lists SCA methods supported by each ASPSP, the implemented specification version and a ressource for further information.
 
@@ -19,11 +19,12 @@ The table below lists SCA methods supported by each ASPSP, the implemented speci
 | Erste Bank | AT | 1.3 | YES | NO | NO | NO | https://stuzza.at/de/xs2a-api.html |
 | Fidor Bank AG | DE |  | NO | YES | NO | YES | http://fidor.de/psd2 |
 | FIDUCIA & GAD IT AG (Volksbanken und Raiffeisenbanken, GLS Bank, EthikBank, etc.) | DE | 1.2 | NO | NO | NO | YES | https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html |
+| Hypo Tirol Bank AG | AT | 1.3.4 | NO | YES | NO | NO | https://www.hypotirol.com/oesterreich/digital/psd2/psd2-fuer-drittanbieter/ |
 | ING-DiBa AG | DE | 1.3 | NO | YES | NO | NO | https://developer.ing.com/openbanking/ |
 | Postbank eine Niederlassung der DB PFB AG | DE | 1.3 | NO | NO | NO | YES | https://developer.db.com/products/psd2 |
 | Raiffeisen Gruppe | AT | 1.3 | NO | YES | NO| NO | https://stuzza.at/de/xs2a-api.html |
 | Sparda-Bank | DE | 1.3 | YES | NO | NO | NO | https://www.sopra-financial-technology.com/psd2 |
-| Sparkassen, Landeskassen, Weberbank | DE | 1.3 | YES | YES | NO | YES | https://xs2a.sparkassen-hub.com/home |
+| Sparkassen, Landeskassen, Weberbank | DE | 1.3 | NO | YES | NO | YES | https://xs2a.sparkassen-hub.com/home |
 | Targobank | DE | 1.3 | NO | NO | YES | YES | https://www.bank-verlag.de/psd2-targobank |
 | UmweltBank AG | DE | 1.3 | NO | NO | YES | YES | https://open-banking.pass-consulting.com/ |
 | UniCredit Bank AG ("HypoVereinsbank") | DE | 1.1 | YES | NO | NO | YES | https://developer.unicredit.eu/ |
