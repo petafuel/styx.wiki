@@ -1,6 +1,6 @@
 The following directory is 'work-in-progress'. No liability assumed.
 
-Updated: 2019-09-30
+Updated: 2019-10-10
 
 The table below lists SCA methods supported by each ASPSP, the implemented specification version and a ressource for further information.
 
@@ -27,5 +27,5 @@ The table below lists SCA methods supported by each ASPSP, the implemented speci
 | Sparkassen, Landeskassen, Weberbank | DE | 1.3 | NO | YES | NO | YES | https://xs2a.sparkassen-hub.com/home |
 | Targobank | DE | 1.3 | NO | NO | YES | YES | https://www.bank-verlag.de/psd2-targobank |
 | UmweltBank AG | DE | 1.3 | NO | NO | YES | YES | https://open-banking.pass-consulting.com/ |
-| UniCredit Bank AG ("HypoVereinsbank") | DE | 1.1 | YES | NO | NO | YES | https://developer.unicredit.eu/ |
-| UniCredit Bank Austria | AT | 1.1 | YES | NO | NO | NO | https://stuzza.at/de/xs2a-api.html |
+| UniCredit Bank AG ("HypoVereinsbank") | DE | 1.3.4 | YES | NO | NO | YES | https://developer.unicredit.eu/ |
+| UniCredit Bank Austria | AT | 1.3.4 | YES | NO | NO | NO | https://stuzza.at/de/xs2a-api.html |
