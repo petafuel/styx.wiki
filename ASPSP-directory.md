@@ -8,6 +8,7 @@ The table below lists SCA methods supported by each ASPSP, the implemented speci
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3Banken Gruppe | AT | 1.3 | NO | NO | YES | YES | https://stuzza.at/de/xs2a-api.html |
 | BAWAG P.S.K. | AT | 1.3 | NO | YES | NO| NO | https://stuzza.at/de/xs2a-api.html |
+| buddybank | IT | 1.3.4 | NO | NO | YES | NO| https://developer.unicredit.eu/ |
 | Commerzbank AG | DE | 1.3 | NO | YES | NO | NO | https://psd2.developer.commerzbank.com |
 | Consorsbank (BNP Paribas S.A.) | DE | 1.3 |  YES | NO | NO | NO | https://www.consorsbank.de/ev/Service-Beratung/xs2a |
 | Deutsche Bank PFB AG + Norisbank GmbH | DE | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
@@ -29,3 +30,9 @@ The table below lists SCA methods supported by each ASPSP, the implemented speci
 | UmweltBank AG | DE | 1.3 | NO | NO | YES | YES | https://open-banking.pass-consulting.com/ |
 | UniCredit Bank AG ("HypoVereinsbank") | DE | 1.3.4 | YES | NO | NO | YES | https://developer.unicredit.eu/ |
 | UniCredit Bank Austria | AT | 1.3.4 | YES | NO | NO | NO | https://stuzza.at/de/xs2a-api.html |
+| UniCredit Bank Hungary ZRT | HU | 1.3.4 | YES | NO | NO | NO | https://developer.unicredit.eu/ |
+| UniCredit Bank S.A. | RO | 1.3.4 | YES | NO | NO | NO | https://developer.unicredit.eu/ |
+| UniCredit Banka Slovenija d.d. | SI | 1.3.4 | YES | NO | NO | NO | https://developer.unicredit.eu/ |
+| UniCredit Bulbank AD | BG | 1.3.4 | YES | NO | NO | NO | https://developer.unicredit.eu/ |
+| UniCredit SpA | IT | 1.3.4 | YES | NO | NO | NO | https://developer.unicredit.eu/ |
+| Zagrebacka banka d.d. | HR | 1.3.4 | YES | NO | NO | NO | https://developer.unicredit.eu/ |
