@@ -1,6 +1,6 @@
 The following directory is 'work-in-progress'. No liability assumed.
 
-Updated: 2019-10-10
+Updated: 2019-11-13
 
 The table below lists SCA methods supported by each ASPSP, the implemented specification version and a ressource for further information.
 
@@ -9,7 +9,7 @@ The table below lists SCA methods supported by each ASPSP, the implemented speci
 | 3Banken Gruppe | AT | 1.3 | NO | NO | YES | YES | https://stuzza.at/de/xs2a-api.html |
 | BAWAG P.S.K. | AT | 1.3 | NO | YES | NO| NO | https://stuzza.at/de/xs2a-api.html |
 | buddybank | IT | 1.3.4 | NO | NO | YES | NO| https://developer.unicredit.eu/ |
-| Commerzbank AG | DE | 1.3 | NO | YES | NO | NO | https://psd2.developer.commerzbank.com |
+| Commerzbank AG | DE | 1.3.2 | NO | YES | NO | NO | https://psd2.developer.commerzbank.com |
 | Consorsbank (BNP Paribas S.A.) | DE | 1.3 |  YES | NO | NO | NO | https://www.consorsbank.de/ev/Service-Beratung/xs2a |
 | Deutsche Bank PFB AG + Norisbank GmbH | DE | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
 | Deutsche Bank AG (Corporate) | EU | 1.3 | YES | NO | NO | YES | https://developer.db.com/products/psd2 |
@@ -24,9 +24,10 @@ The table below lists SCA methods supported by each ASPSP, the implemented speci
 | ING-DiBa AG | DE | 1.3 | NO | YES | NO | NO | https://developer.ing.com/openbanking/ |
 | Postbank eine Niederlassung der DB PFB AG | DE | 1.3 | NO | NO | NO | YES | https://developer.db.com/products/psd2 |
 | Raiffeisen Gruppe | AT | 1.3 | NO | YES | NO| NO | https://stuzza.at/de/xs2a-api.html |
+| Santander Consumer Bank AG | DE | 1.3.3 |  | YES |  |  | https://apiportal-sandbox.santander.de/ |
 | Sparda-Bank | DE | 1.3 | YES | NO | NO | NO | https://www.sopra-financial-technology.com/psd2 |
 | Sparkassen, Landeskassen, Weberbank | DE | 1.3 | NO | YES | NO | YES | https://xs2a.sparkassen-hub.com/home |
-| Targobank | DE | 1.3 | NO | NO | YES | YES | https://www.bank-verlag.de/psd2-targobank |
+| Targobank | DE | 1.3.3 | NO | NO | YES | YES | https://www.bank-verlag.de/psd2-targobank |
 | UmweltBank AG | DE | 1.3 | NO | NO | YES | YES | https://open-banking.pass-consulting.com/ |
 | UniCredit Bank AG ("HypoVereinsbank") | DE | 1.3.4 | YES | NO | NO | YES | https://developer.unicredit.eu/ |
 | UniCredit Bank Austria | AT | 1.3.4 | YES | NO | NO | NO | https://stuzza.at/de/xs2a-api.html |
