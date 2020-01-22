@@ -1,4 +1,4 @@
-# API Standards
+## API Standards
 
 The following list gives an overview of some common open APIs for PSD2:
 
@@ -8,10 +8,10 @@ The following list gives an overview of some common open APIs for PSD2:
 * [Open Bank Project](https://psd2-api.openbankproject.com/)
 * [Slovak Banking API](https://www.sbaonline.sk/ProjectDetail?name=slovak-banking-api)
 
-# List of participating banks and other organisations in the Berlin Group
+## List of participating banks and other organisations in the Berlin Group
 
 Source: https://www.berlin-group.org/psd2-access-to-bank-accounts  
-Updated: 2019-08-20
+Updated: 2019-09-25
 
 As Styx focuses on implementing a client for the Berlin Group NextGenPSD2 you can find a list of organisations that joined the Berlin Group below:
 
@@ -48,9 +48,11 @@ As Styx focuses on implementing a client for the Berlin Group NextGenPSD2 you ca
 | Finance Latvia Association | Latvia |
 | First Data Europe Limited | United Kingdom |
 | Holvi Payment Services Ltd | Finland |
+| iCard AD | Bulgaria |
 | J.P. Morgan | United Kingdom |
 | Liberbank SA | Spain |
 | Mastercard Europe SPRL | Belgium |
+| myPOS Europe Ltd | Bulgaria |
 | N26 Bank GmbH | Germany |
 | National Payment Card System (NSPK) | Russia |
 | Nets A/S | Denmark |
