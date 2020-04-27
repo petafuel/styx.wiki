@@ -1,5 +1,5 @@
 Source: https://www.berlin-group.org/psd2-access-to-bank-accounts  
-Updated: 2019-09-25
+Updated: 2020-03-02
 
 As Styx focuses on implementing a client for the Berlin Group NextGenPSD2 you can find a list of organisations that joined the Berlin Group below:
 
@@ -16,7 +16,8 @@ As Styx focuses on implementing a client for the Berlin Group NextGenPSD2 you ca
 | Bits AS | Norway |
 | Borica AD | Bulgaria |
 | BVR (Bundesverband der Deutschen Volksbanken und Raiffeisenbanken - National Association of German Cooperative Banks) | Germany |
-| Consorzio CBI | Italy |
+| CBI S.c.p.a | Italy |
+| Commerzbank AG | Germany |
 | Credorax Bank Ltd. | Malta |
 | Croatian Banking Association | Croatia |
 | Danske Bank A/S | Denmark |
